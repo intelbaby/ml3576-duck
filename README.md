@@ -72,6 +72,24 @@
 - Wireless display
 - HDMI 4K output
 
+## 📦 In-Box Guide
+
+### Assembly Guide
+
+<p align="center">
+  <a href="images/MLDuckINBOXGUIDE.png">
+    <img src="images/MLDuckINBOXGUIDE.png" alt="MLDuck assembly guide" width="800">
+  </a>
+</p>
+
+### Offline Voice Commands
+
+<p align="center">
+  <a href="images/MLDuckINBOXGUIDE-2.png">
+    <img src="images/MLDuckINBOXGUIDE-2.png" alt="MLDuck offline voice command list" width="800">
+  </a>
+</p>
+
 ## 🚀 Quick Start
 
 *Coming soon — SDK v0.1.0 is in preparation.*

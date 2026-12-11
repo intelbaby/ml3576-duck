@@ -71,6 +71,24 @@
 - 无线显示
 - HDMI 4K 输出
 
+## 📦 随箱说明
+
+### 组装示意图
+
+<p align="center">
+  <a href="images/MLDuckINBOXGUIDE.png">
+    <img src="images/MLDuckINBOXGUIDE.png" alt="MLDuck 组装示意图" width="800">
+  </a>
+</p>
+
+### 离线语音控制表
+
+<p align="center">
+  <a href="images/MLDuckINBOXGUIDE-2.png">
+    <img src="images/MLDuckINBOXGUIDE-2.png" alt="MLDuck 离线语音控制表" width="800">
+  </a>
+</p>
+
 ## 🚀 快速开始
 
 *SDK 正在准备中，即将发布。*
