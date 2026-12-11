@@ -18,7 +18,7 @@
 
 ## 🎬 演示视频
 
-[观看 MLDuck 产品视频](media/MLDuck-AD-01.mp4)（MP4，64 MB）
+[观看 MLDuck 产品视频](https://public-show.oss-cn-beijing.aliyuncs.com/mv/MLDuck-AD-01.mp4)（MP4）
 
 ## 📌 开源范围
 

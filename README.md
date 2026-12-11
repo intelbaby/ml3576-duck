@@ -19,7 +19,7 @@
 
 ## 🎬 Demo Video
 
-[Watch the MLDuck product video](media/MLDuck-AD-01.mp4) (MP4, 64 MB)
+[Watch the MLDuck product video](https://public-show.oss-cn-beijing.aliyuncs.com/mv/MLDuck-AD-01.mp4) (MP4)
 
 ## 📌 Open Source Scope
 
