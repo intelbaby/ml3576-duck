@@ -53,7 +53,7 @@
 - 自动巡航
 - 边缘检测
 
-📖 [完整离线语音指令清单](docs/voice-commands.zh-CN.md) —— 内置 70+ 唤醒词与指令。
+📖 [完整离线语音指令清单](docs/voice-commands.zh-CN.md) —— 内置 59 条唤醒词与指令。
 
 ### ☁️ Intelbaby 机器人云服务
 
