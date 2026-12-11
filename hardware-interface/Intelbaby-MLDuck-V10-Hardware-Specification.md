@@ -1,4 +1,7 @@
 # MLDuck V10 电机控制板硬件规格书
+
+[English](Intelbaby-MLDuck-V10-Hardware-Specification-en.md) | **简体中文**
+
 文件标识：INT-PUB-MLDUCK-V10-HW-SPEC-01
 发布版本：V1.0.0
 日期：2026-11-01

@@ -1,4 +1,7 @@
 # ML3576 V10 核心板硬件规格书
+
+[English](Intelbaby-ML3576-V10-Hardware-Specification-en.md) | **简体中文**
+
 文件标识：INT-PUB-ML3576-V10-HW-SPEC-01
 发布版本：V1.0.0
 日期：2026-07-26
