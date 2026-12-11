@@ -17,6 +17,10 @@
 
 ---
 
+## 🎬 Demo Video
+
+[Watch the MLDuck product video](media/MLDuck-AD-01.mp4) (MP4, 64 MB)
+
 ## 📌 Open Source Scope
 
 | Content | Status | License |
